@@ -1,0 +1,183 @@
+{
+ "whatsapp": null,
+ "email": null,
+ "consult_fee": null,
+ "maps_embed": null,
+ "site_url": "https://new-concepts-dental-dombivli.vercel.app",
+ "five_star_count": null,
+ "facilities": [],
+ "reviews": [],
+ "slug": "new-concepts-dental-dombivli",
+ "name": "Dr. Nitin Joshi's New Concepts Dental Clinic and Implant Centre",
+ "short_name": "New Concepts Dental",
+ "brand_mark": "N",
+ "tagline": "Dental Clinic & Implant Centre · Dombivli West",
+ "city": "Dombivli",
+ "area": "Shastri Nagar, Dombivli West",
+ "state": "Maharashtra",
+ "pincode": "421202",
+ "address": "8, 1st Floor, Gauri Shankar Apartment, Shastri Nagar, Near Bharat Natya Mandir, Dombivli West, Maharashtra 421202",
+ "landmark": "Near Bharat Natya Mandir, Shastri Nagar",
+ "phone_display": "099676 68923",
+ "phone_tel": "+919967668923",
+ "rating": 4.9,
+ "review_count": 526,
+ "maps_url": "https://www.google.com/maps/search/?api=1&query=New+Concepts+Dental+Clinic+Dombivli+West",
+ "hours": [
+  {
+   "days": "Monday – Saturday",
+   "time": "10:00 AM – 9:30 PM"
+  },
+  {
+   "days": "Sunday",
+   "time": "Closed"
+  }
+ ],
+ "hours_summary": "Mon–Sat 10 AM–9:30 PM · Sun Closed",
+ "open_hours": {
+  "1": [
+   [
+    10,
+    21.5
+   ]
+  ],
+  "2": [
+   [
+    10,
+    21.5
+   ]
+  ],
+  "3": [
+   [
+    10,
+    21.5
+   ]
+  ],
+  "4": [
+   [
+    10,
+    21.5
+   ]
+  ],
+  "5": [
+   [
+    10,
+    21.5
+   ]
+  ],
+  "6": [
+   [
+    10,
+    21.5
+   ]
+  ]
+ },
+ "doctor": {
+  "name": "Dr. Nitin Joshi",
+  "role": "Chief Dental Surgeon",
+  "qualifications": null,
+  "bio": [
+   "Dr. Nitin Joshi founded New Concepts Dental Clinic and Implant Centre in Shastri Nagar, Dombivli West. The clinic describes itself as a decades-old trusted institution in Dombivli West, serving generations of families from the same neighbourhood.",
+   "The practice today works as a team clinic — patients also mention treatment by Dr. Jay and Dr. Tripti Kothari in their reviews."
+  ],
+  "focus": [
+   "Dental Implants",
+   "General & Family Dentistry",
+   "Crowns & Bridges"
+  ]
+ },
+ "languages": [],
+ "services_listed": [
+  "dental-implants"
+ ],
+ "accent": {
+  "accent": "#5b4bc4",
+  "accent_d": "#46379e",
+  "accent_soft": "#e9e6fb",
+  "ink": "#171233",
+  "ink_2": "#241a4d",
+  "glow": "rgba(91,75,196,.22)"
+ },
+ "images": {
+  "hero": "3845736.jpg",
+  "about": "3845125.jpg",
+  "doctor": "4269362.jpg",
+  "gallery": [
+   "real-01.jpg",
+   "3845736.jpg",
+   "3845125.jpg",
+   "4269362.jpg",
+   "3845763.jpg",
+   "3845806.jpg",
+   "4269370.jpg",
+   "6502306.jpg"
+  ]
+ },
+ "copy": {
+  "hero_lines": [
+   "Decades of trusted dentistry in *Dombivli West*",
+   "now with modern implant care"
+  ],
+  "hero_sub": "New Concepts Dental Clinic and Implant Centre, Shastri Nagar, has served Dombivli West families for decades under Dr. Nitin Joshi — open long hours, six days a week, near Bharat Natya Mandir.",
+  "why_intro": "Why Shastri Nagar families keep coming back to New Concepts.",
+  "why_points": [
+   [
+    "A Dombivli institution",
+    "The clinic describes itself as a decades-old trusted name in Dombivli West — the kind of practice parents recommend to their children."
+   ],
+   [
+    "4.9 from 526 reviews",
+    "Rated 4.9 across 526 reviews, with patients naming the treating doctors and the care they received."
+   ],
+   [
+    "Open till 9:30 PM",
+    "Monday to Saturday, 10 AM to 9:30 PM — evening slots that work after office, college and the local train commute."
+   ],
+   [
+    "Implant centre under one roof",
+    "As its name says, this is a dental clinic and implant centre, so missing-teeth replacement is planned and completed in-house."
+   ]
+  ],
+  "about_intro": "One of Dombivli West's long-standing dental practices, in Shastri Nagar near Bharat Natya Mandir.",
+  "about_paras": [
+   "New Concepts Dental Clinic and Implant Centre is on the first floor of Gauri Shankar Apartment, Shastri Nagar, near Bharat Natya Mandir in Dombivli West. Founded by Dr. Nitin Joshi, the clinic presents itself as a decades-old institution — a fixture of the neighbourhood rather than a new franchise outlet.",
+   "That longevity shows in its reviews: 4.9 stars from 526 patients, many of them families who have been treated here across years. Alongside Dr. Joshi, patients mention Dr. Jay and Dr. Tripti Kothari as treating doctors at the clinic.",
+   "The clinic is open Monday to Saturday from 10 AM to 9:30 PM and closed on Sundays. Call 099676 68923 to book, or to ask about implant and other treatment costs before visiting."
+  ],
+  "doctor_intro": "Dr. Nitin Joshi built New Concepts into a Dombivli West institution; today he leads a team that patients also know through Dr. Jay and Dr. Tripti Kothari.",
+  "journey_intro": "A first visit to New Concepts, step by step.",
+  "reviews_intro": "New Concepts Dental Clinic is rated 4.9 from 526 reviews. See the latest patient experiences on Google Maps.",
+  "location_note": "We are at 8, Gauri Shankar Apartment, 1st floor, Shastri Nagar, near Bharat Natya Mandir, Dombivli West. Tap Directions for the route.",
+  "footer_about": "Dr. Nitin Joshi's New Concepts Dental Clinic and Implant Centre — decades of family dentistry and implants in Shastri Nagar, Dombivli West.",
+  "cta_title": "Your family's dentist in Dombivli West.",
+  "cta_sub": "Call 099676 68923 — open Monday to Saturday till 9:30 PM near Bharat Natya Mandir.",
+  "seo_title": "New Concepts Dental Clinic Dombivli West | Dr. Nitin Joshi Implant Centre",
+  "seo_desc": "Dr. Nitin Joshi's New Concepts Dental Clinic and Implant Centre, Shastri Nagar, Dombivli West. Rated 4.9 from 526 reviews. Open Mon–Sat 10 AM–9:30 PM. Call 099676 68923."
+ },
+ "faqs": [
+  [
+   "Where is New Concepts Dental Clinic?",
+   "8, 1st Floor, Gauri Shankar Apartment, Shastri Nagar, near Bharat Natya Mandir, Dombivli West, Maharashtra 421202."
+  ],
+  [
+   "What are the timings?",
+   "Monday to Saturday, 10:00 AM–9:30 PM. Closed on Sundays."
+  ],
+  [
+   "Who are the doctors here?",
+   "The clinic was founded by Dr. Nitin Joshi. Patients also mention Dr. Jay and Dr. Tripti Kothari in reviews."
+  ],
+  [
+   "Does the clinic do dental implants?",
+   "Yes — it is a dental clinic and implant centre, so implant treatment is planned and carried out at the clinic. Call 099676 68923 to discuss suitability and cost."
+  ],
+  [
+   "How do I book?",
+   "Call 099676 68923 during clinic hours to fix an appointment."
+  ],
+  [
+   "What will treatment cost?",
+   "Pricing is confirmed after examination, depending on the treatment needed. Call the clinic for guidance — costs are not quoted without seeing the case."
+  ]
+ ]
+}
